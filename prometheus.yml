@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "student-performance-app"
+    static_configs:
+      - targets: ["student-app:8000"]

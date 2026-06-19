@@ -1,0 +1,7 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+logs.txt
+app_step6_backup.py
+app_step7_backup.py
